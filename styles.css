@@ -1,0 +1,375 @@
+:root {
+    color-scheme: light;
+    --background: #f5f7fb;
+    --surface: #ffffff;
+    --text: #172033;
+    --muted: #46536a;
+    --primary: #174ea6;
+    --primary-dark: #0b3475;
+    --accent: #dbeafe;
+    --border: #b8c2d1;
+    --success: #126b3a;
+    --error: #b42318;
+    --focus: #ffbf47;
+    --shadow: 0 0.5rem 1.5rem rgb(23 32 51 / 10%);
+    font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.6;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-width: 20rem;
+    margin: 0;
+    color: var(--text);
+    background: var(--background);
+    font-size: 1rem;
+}
+
+a {
+    color: var(--primary);
+    text-underline-offset: 0.2em;
+}
+
+a:hover {
+    color: var(--primary-dark);
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+    outline: 0.2rem solid var(--focus);
+    outline-offset: 0.2rem;
+}
+
+.skip-link {
+    position: absolute;
+    z-index: 10;
+    top: -5rem;
+    left: 1rem;
+    padding: 0.75rem 1rem;
+    color: #ffffff;
+    background: var(--primary-dark);
+    font-weight: 700;
+}
+
+.skip-link:focus {
+    top: 1rem;
+}
+
+.site-header,
+.site-footer {
+    color: #ffffff;
+    background: #10203a;
+}
+
+.header-inner,
+.footer-inner,
+main {
+    width: min(70rem, calc(100% - 2rem));
+    margin-inline: auto;
+}
+
+.header-inner {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding-block: 1rem;
+}
+
+.brand {
+    color: #ffffff;
+    font-size: 1.25rem;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.site-nav ul,
+.social-links,
+.tag-list,
+.project-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.site-nav a {
+    display: block;
+    padding: 0.5rem 0.75rem;
+    border-radius: 0.35rem;
+    color: #ffffff;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.site-nav a:hover,
+.site-nav a[aria-current="page"] {
+    color: #10203a;
+    background: #ffffff;
+}
+
+main {
+    padding-block: 2rem 4rem;
+}
+
+section {
+    margin-block: 2rem;
+}
+
+.hero {
+    padding: clamp(2rem, 7vw, 5rem) clamp(1rem, 5vw, 4rem);
+    border-radius: 1rem;
+    background: linear-gradient(135deg, #dbeafe, #ffffff);
+    box-shadow: var(--shadow);
+}
+
+.eyebrow {
+    margin-bottom: 0.25rem;
+    color: var(--primary-dark);
+    font-weight: 800;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+
+h1,
+h2,
+h3 {
+    line-height: 1.2;
+}
+
+h1 {
+    max-width: 18ch;
+    margin-block: 0.25rem 1rem;
+    font-size: clamp(2.25rem, 7vw, 4.5rem);
+}
+
+h2 {
+    margin-top: 0;
+    font-size: clamp(1.75rem, 4vw, 2.5rem);
+}
+
+h3 {
+    font-size: 1.25rem;
+}
+
+.lead {
+    max-width: 65ch;
+    color: var(--muted);
+    font-size: clamp(1.1rem, 2.5vw, 1.3rem);
+}
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 1.5rem;
+}
+
+.button {
+    display: inline-block;
+    padding: 0.7rem 1rem;
+    border: 0.125rem solid var(--primary);
+    border-radius: 0.4rem;
+    color: #ffffff;
+    background: var(--primary);
+    font: inherit;
+    font-weight: 800;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.button:hover {
+    color: #ffffff;
+    background: var(--primary-dark);
+    border-color: var(--primary-dark);
+}
+
+.button-secondary {
+    color: var(--primary-dark);
+    background: transparent;
+}
+
+.button-secondary:hover {
+    color: #ffffff;
+}
+
+.grid {
+    display: grid;
+    gap: 1rem;
+}
+
+.card,
+.content-panel,
+form {
+    padding: 1.25rem;
+    border: 0.0625rem solid var(--border);
+    border-radius: 0.75rem;
+    background: var(--surface);
+    box-shadow: var(--shadow);
+}
+
+.card h3 {
+    margin-top: 0;
+}
+
+.tag-list li {
+    padding: 0.35rem 0.65rem;
+    border-radius: 2rem;
+    color: var(--primary-dark);
+    background: var(--accent);
+    font-weight: 700;
+}
+
+.profile-figure {
+    max-width: 32rem;
+    margin: 0;
+}
+
+.profile-placeholder {
+    display: grid;
+    min-height: 15rem;
+    place-items: center;
+    border-radius: 0.75rem;
+    color: #ffffff;
+    background: #174ea6;
+    font-size: 5rem;
+    font-weight: 800;
+}
+
+figcaption {
+    margin-top: 0.5rem;
+    color: var(--muted);
+}
+
+address {
+    font-style: normal;
+}
+
+form {
+    max-width: 46rem;
+}
+
+fieldset {
+    display: grid;
+    gap: 1rem;
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+legend {
+    margin-bottom: 1rem;
+    font-size: 1.25rem;
+    font-weight: 800;
+}
+
+.form-field {
+    display: grid;
+    gap: 0.35rem;
+}
+
+label {
+    font-weight: 800;
+}
+
+.required {
+    color: var(--error);
+}
+
+.field-hint,
+.field-error {
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+.field-hint {
+    color: var(--muted);
+}
+
+.field-error,
+.form-status.error {
+    color: var(--error);
+}
+
+.form-status.success {
+    color: var(--success);
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 0.7rem;
+    border: 0.125rem solid #6b778c;
+    border-radius: 0.35rem;
+    color: var(--text);
+    background: #ffffff;
+    font: inherit;
+}
+
+input[aria-invalid="true"],
+textarea[aria-invalid="true"] {
+    border-color: var(--error);
+}
+
+textarea {
+    resize: vertical;
+}
+
+.form-status {
+    min-height: 1.6rem;
+    margin-block: 1rem;
+    font-weight: 800;
+}
+
+.site-footer {
+    padding-block: 2rem;
+}
+
+.footer-inner {
+    display: grid;
+    gap: 1rem;
+}
+
+.site-footer a {
+    color: #ffffff;
+}
+
+@media (min-width: 45rem) {
+    .header-inner {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .grid-three {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .footer-inner {
+        grid-template-columns: 1fr auto;
+        align-items: center;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+    }
+}

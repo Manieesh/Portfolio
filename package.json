@@ -1,0 +1,11 @@
+{
+  "name": "untitled",
+  "version": "1.0.0",
+  "description": "Accessible multi-page portfolio website for Manieesh Kumar",
+  "main": "index.js",
+  "scripts": {
+    "start": "npx serve .",
+    "test": "echo \"Run a Lighthouse audit against the local site\""
+  },
+  "private": true
+}
